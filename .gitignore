@@ -1,0 +1,39 @@
+# 憑證與環境變數
+.env
+.env.*
+!.env.example
+
+# 系統與編輯器
+.DS_Store
+.obsidian/
+.claude/
+.agents/
+
+# 依賴與建置產物
+node_modules/
+.next/
+dist/
+build/
+.venv*/
+__pycache__/
+*.log
+
+# 暫存
+tmp/
+outputs/
+.scratch/
+
+# 大型影音素材（避免被 commit 進版控造成 .git 爆炸）
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.m4v
+*.avi
+*.AVI
+*.mp3
+*.m4a
+*.wav
+12 週 OGSM 結業式影片/
+0727 短影音/
+video-projects/
